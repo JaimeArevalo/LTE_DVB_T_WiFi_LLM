@@ -1,0 +1,6 @@
+Here you must place two folders.
+Get the dataset from here: https://github.com/felixsuarez0727/LTE_DVB_T_WiFi_Dataset
+
+Example:
+/train:  it will hold all the files LTE, DBVT, WiFi together.
+/test: it will hold all the files LTE, DBVT, WiFi together.

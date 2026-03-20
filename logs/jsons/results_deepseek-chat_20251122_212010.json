@@ -1,0 +1,273 @@
+{
+  "metadata": {
+    "model": "deepseek-chat",
+    "confidence_threshold": 0.6,
+    "train_path": ".\\dataset\\train\\",
+    "test_path": ".\\dataset\\test\\",
+    "total_files": 32,
+    "total_time_seconds": 204.674233,
+    "average_time_per_file": 6.39607,
+    "cleaned_accuracy": 1.0,
+    "correct_predictions": 32,
+    "incorrect_predictions": 0,
+    "invalid_unknown": 0
+  },
+  "predictions": [
+    {
+      "filename": "dvbt10Msps_g30_merelbeke_f482MHz_r1.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 6.851824
+    },
+    {
+      "filename": "dvbt10Msps_g30_merelbeke_f482MHz_r2.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 6.724418
+    },
+    {
+      "filename": "dvbt10Msps_g30_reep_f482MHz_r1.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 7.882233
+    },
+    {
+      "filename": "dvbt_g30_gentbrugge_f482MHz_r3.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 6.55158
+    },
+    {
+      "filename": "dvbt_g30_gentbrugge_f482MHz_r5.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 6.493117
+    },
+    {
+      "filename": "dvbt_g30_gentbrugge_f482MHz_r6.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 6.947232
+    },
+    {
+      "filename": "dvbt_g30_rabot_f482MHz_r1.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.85,
+      "confidence_percent": "85.0%",
+      "time_seconds": 6.980348
+    },
+    {
+      "filename": "dvbt_g30_uz_f482MHz_r10.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 7.051289
+    },
+    {
+      "filename": "dvbt_g30_uz_f482MHz_r6.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.85,
+      "confidence_percent": "85.0%",
+      "time_seconds": 6.714183
+    },
+    {
+      "filename": "dvbt_g30_uz_f482MHz_r7.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 6.505699
+    },
+    {
+      "filename": "dvbt_g30_uz_f482MHz_r8.bin",
+      "true_class": "DVB-T",
+      "predicted_class": "DVB-T",
+      "confidence": 0.85,
+      "confidence_percent": "85.0%",
+      "time_seconds": 6.794744
+    },
+    {
+      "filename": "lte10Msps_g30_reep_f806MHz_r1.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 6.140958
+    },
+    {
+      "filename": "lte_g30_gentbrugge_f806MHz_r6.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 6.323408
+    },
+    {
+      "filename": "lte_g30_igent_f806MHz_r10.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 4.324796
+    },
+    {
+      "filename": "lte_g30_igent_f806MHz_r3.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 5.335576
+    },
+    {
+      "filename": "lte_g30_igent_f806MHz_r8.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.85,
+      "confidence_percent": "85.0%",
+      "time_seconds": 6.633399
+    },
+    {
+      "filename": "lte_g30_merelbeke_f806MHz_r4.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 8.802516
+    },
+    {
+      "filename": "lte_g30_rabot_f806MHz_r10.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 7.087807
+    },
+    {
+      "filename": "lte_g30_rabot_f806MHz_r3.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 6.546382
+    },
+    {
+      "filename": "lte_g30_reep_f806MHz_r4.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 5.996794
+    },
+    {
+      "filename": "lte_g30_reep_f806MHz_r7.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 7.322413
+    },
+    {
+      "filename": "lte_g30_uz_f806MHz_r5.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 5.173434
+    },
+    {
+      "filename": "lte_g30_uz_f806MHz_r7.bin",
+      "true_class": "LTE",
+      "predicted_class": "LTE",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 6.363244
+    },
+    {
+      "filename": "wf10Msps_g76_reep_f5240MHz_r1.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.78,
+      "confidence_percent": "78.0%",
+      "time_seconds": 5.519053
+    },
+    {
+      "filename": "wf_g30_merelbeke_f2412MHz_r1.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 6.045748
+    },
+    {
+      "filename": "wf_g76_gentbrugge_f5240MHz_r1.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 6.149205
+    },
+    {
+      "filename": "wf_g76_gentbrugge_f5240MHz_r7.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.92,
+      "confidence_percent": "92.0%",
+      "time_seconds": 6.060314
+    },
+    {
+      "filename": "wf_g76_gentbrugge_f5240MHz_r9.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.89,
+      "confidence_percent": "89.0%",
+      "time_seconds": 5.749314
+    },
+    {
+      "filename": "wf_g76_rabot_f5240MHz_r8.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.85,
+      "confidence_percent": "85.0%",
+      "time_seconds": 5.860239
+    },
+    {
+      "filename": "wf_g76_reep_f5240MHz_r6.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.91,
+      "confidence_percent": "91.0%",
+      "time_seconds": 5.896609
+    },
+    {
+      "filename": "wf_g76_reep_f5240MHz_r7.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.82,
+      "confidence_percent": "82.0%",
+      "time_seconds": 5.878632
+    },
+    {
+      "filename": "wf_g76_reep_f5240MHz_r8.bin",
+      "true_class": "WiFi",
+      "predicted_class": "WiFi",
+      "confidence": 0.83,
+      "confidence_percent": "83.0%",
+      "time_seconds": 5.967723
+    }
+  ]
+}

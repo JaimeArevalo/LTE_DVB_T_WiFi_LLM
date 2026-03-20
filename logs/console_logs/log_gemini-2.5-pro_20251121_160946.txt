@@ -1,0 +1,43 @@
+Selecting exemplars...
+Exemplars loaded: 132
+Processing 32 test files in parallel...
+
+dvbt10Msps_g30_merelbeke_f482MHz_r2.bin  | Pred: DVB-T      | Conf: 92.0%  | Time:  22.17s
+dvbt_g30_gentbrugge_f482MHz_r3.bin       | Pred: DVB-T      | Conf: 95.0%  | Time:  25.86s
+dvbt10Msps_g30_reep_f482MHz_r1.bin       | Pred: DVB-T      | Conf: 95.0%  | Time:  26.02s
+dvbt10Msps_g30_merelbeke_f482MHz_r1.bin  | Pred: WiFi       | Conf: 92.0%  | Time:  28.59s
+dvbt_g30_gentbrugge_f482MHz_r5.bin       | Pred: DVB-T      | Conf: 95.0%  | Time:  17.23s
+dvbt_g30_rabot_f482MHz_r1.bin            | Pred: DVB-T      | Conf: 96.0%  | Time:  17.64s
+dvbt_g30_gentbrugge_f482MHz_r6.bin       | Pred: DVB-T      | Conf: 92.0%  | Time:  21.21s
+dvbt_g30_uz_f482MHz_r10.bin              | Pred: DVB-T      | Conf: 92.0%  | Time:  24.06s
+dvbt_g30_uz_f482MHz_r8.bin               | Pred: DVB-T      | Conf: 91.0%  | Time:  19.69s
+lte10Msps_g30_reep_f806MHz_r1.bin        | Pred: LTE        | Conf: 95.0%  | Time:  18.49s
+dvbt_g30_uz_f482MHz_r7.bin               | Pred: WiFi       | Conf: 91.0%  | Time:  34.68s
+lte_g30_gentbrugge_f806MHz_r6.bin        | Pred: LTE        | Conf: 95.0%  | Time:  13.18s
+lte_g30_igent_f806MHz_r10.bin            | Pred: LTE        | Conf: 95.0%  | Time:  13.60s
+dvbt_g30_uz_f482MHz_r6.bin               | Pred: WiFi       | Conf: 85.0%  | Time:  57.44s
+lte_g30_igent_f806MHz_r3.bin             | Pred: LTE        | Conf: 92.0%  | Time:  24.54s
+lte_g30_merelbeke_f806MHz_r4.bin         | Pred: LTE        | Conf: 90.0%  | Time:  18.32s
+lte_g30_igent_f806MHz_r8.bin             | Pred: LTE        | Conf: 85.0%  | Time:  27.37s
+lte_g30_reep_f806MHz_r4.bin              | Pred: LTE        | Conf: 96.0%  | Time:  11.31s
+lte_g30_rabot_f806MHz_r10.bin            | Pred: LTE        | Conf: 96.0%  | Time:  19.46s
+lte_g30_rabot_f806MHz_r3.bin             | Pred: LTE        | Conf: 96.0%  | Time:  21.92s
+lte_g30_reep_f806MHz_r7.bin              | Pred: LTE        | Conf: 96.0%  | Time:  20.83s
+lte_g30_uz_f806MHz_r7.bin                | Pred: LTE        | Conf: 96.0%  | Time:  14.83s
+lte_g30_uz_f806MHz_r5.bin                | Pred: LTE        | Conf: 95.0%  | Time:  18.98s
+wf10Msps_g76_reep_f5240MHz_r1.bin        | Pred: WiFi       | Conf: 92.0%  | Time:  21.40s
+wf_g76_gentbrugge_f5240MHz_r7.bin        | Pred: WiFi       | Conf: 99.0%  | Time:  13.05s
+wf_g76_gentbrugge_f5240MHz_r1.bin        | Pred: WiFi       | Conf: 95.0%  | Time:  16.07s
+wf_g30_merelbeke_f2412MHz_r1.bin         | Pred: WiFi       | Conf: 91.0%  | Time:  27.88s
+wf_g76_rabot_f5240MHz_r8.bin             | Pred: WiFi       | Conf: 99.0%  | Time:  15.70s
+wf_g76_reep_f5240MHz_r6.bin              | Pred: WiFi       | Conf: 99.0%  | Time:  16.18s
+wf_g76_gentbrugge_f5240MHz_r9.bin        | Pred: WiFi       | Conf: 98.0%  | Time:  18.18s
+wf_g76_reep_f5240MHz_r7.bin              | Pred: WiFi       | Conf: 92.0%  | Time:  25.91s
+wf_g76_reep_f5240MHz_r8.bin              | Pred: WiFi       | Conf: 91.0%  | Time:  28.50s
+
+=== RESULTS ===
+Cleaned accuracy: 90.62% (29/32)
+Invalid/unknown: 0/32
+Total time: 700.27s  |  Avg: 21.88s/file
+
+JSON saved to: ./logs/jsons/results_gemini-2.5-pro_20251121_160946.json
